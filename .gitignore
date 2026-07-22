@@ -1,0 +1,51 @@
+# Python Environment & Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Python Cache & Compiled Files
+__pycache__/
+src/__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+
+# OS Specific Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary Data / Log Files
+*.log
+scratch/
+
+# Sensitive files & ZIP Backups
+tickets.csv
+tugas_dari_client.docx
+private_files_backup.zip
+*.zip
+
+data/parsed_tickets.json
+data/classified_tickets.json
+docs/pluang-solution-brief.md
+docs/PRESENTASI_5SLIDE.md
+docs/presentasi.md

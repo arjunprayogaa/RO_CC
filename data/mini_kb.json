@@ -1,0 +1,560 @@
+[
+  {
+    "id": "kb_001",
+    "category": "Pertanyaan Produk",
+    "title": "Pembukaan Chat dan Perkenalan Agent",
+    "content": "Saat memulai interaksi dengan pengguna, agent wajib memberikan sapaan yang ramah sesuai waktu (pagi/siang/sore/malam) dan memperkenalkan diri. Pastikan untuk mengonfirmasi bahwa pengguna telah terhubung dengan agent yang bersangkutan.\n\n**Langkah-langkah Penanganan:**\n1.  Sapa pengguna dengan ramah sesuai waktu (Pagi/Siang/Sore/Malam).\n2.  Perkenalkan diri Anda sebagai agent yang melayani.\n3.  Konfirmasi bahwa pengguna telah terhubung dengan Anda.\n\n**Contoh:**\n*   'Hai Selamat Pagi/Siang/Sore/Malam, Kak. Saat ini kamu terhubung dengan [Nama Agent] :)'\n*   'Hi kak selamat pagi/siang/sore/malam, saat ini kamu terhubung dengan [Nama Agent] :)'",
+    "tags": [
+      "greeting",
+      "introduction",
+      "agent",
+      "pembukaan",
+      "sapaan",
+      "perkenalan"
+    ],
+    "source_ticket_count": 82
+  },
+  {
+    "id": "kb_002",
+    "category": "Pertanyaan Produk",
+    "title": "Penanganan Chat Tidak Aktif",
+    "content": "Apabila pengguna tidak memberikan respon dalam jangka waktu tertentu, agent harus mengirimkan pesan pengingat untuk memastikan pengguna masih berada dalam sesi chat. Informasikan bahwa chat akan otomatis tertutup jika tidak ada respon lebih lanjut.\n\n**Langkah-langkah Penanganan:**\n1.  Kirim pesan pengingat kepada pengguna setelah periode tidak aktif.\n2.  Informasikan bahwa chat akan otomatis tertutup jika tidak ada respon.\n3.  Tunggu respon pengguna atau biarkan chat tertutup secara otomatis.\n\n**Contoh:**\n*   'Apakah Anda masih di dalam chat ini? Chat ini akan otomatis tertutup jika tidak ada respon dari Anda. Terima kasih'",
+    "tags": [
+      "inactive chat",
+      "no response",
+      "auto-close",
+      "tidak aktif",
+      "respon",
+      "pengingat"
+    ],
+    "source_ticket_count": 82
+  },
+  {
+    "id": "kb_003",
+    "category": "Pertanyaan Produk",
+    "title": "Panduan Penarikan Emas Fisik",
+    "content": "Ketika pengguna menanyakan tentang penarikan emas fisik, agent harus terlebih dahulu menginformasikan bahwa pengecekan akan dilakukan dan meminta kesediaan pengguna untuk menunggu. Setelah informasi tersedia, sampaikan syarat dan ketentuan penarikan emas fisik secara lengkap, serta arahkan ke tautan informasi lebih lanjut jika diperlukan.\n\n**Langkah-langkah Penanganan:**\n1.  **Konfirmasi Pengecekan:** Sampaikan bahwa Anda akan melakukan pengecekan dan mohon kesediaan pengguna untuk menunggu. Contoh: 'Menanggapi pertanyaan kamu, kami akan melakukan pengecekan dulu, mohon kesediaannya untuk menunggu ya kak.' atau 'Dengan senang hati kami informasikan terkait pertanyaan yang kamu ajukan. Kami akan melakukan pengecekan terlebih dahulu ya, Kak. Mohon kesediaannya untuk menunggu.'\n2.  **Sampaikan Syarat & Ketentuan Penarikan Emas Fisik:** Setelah pengecekan selesai, informasikan detail berikut:\n    *   Alamat pengiriman emas harus sesuai dengan kartu identitas (KTP) yang telah terverifikasi. Pengguna dapat menggunakan alamat domisili atau alamat kantor sebagai alternatif, dengan melampirkan surat keterangan domisili.\n    *   Biaya pengiriman emas atau ongkos kirim tergantung jarak/lokasi. Biaya cetak emas dan ongkos kirim akan dikonversikan ke nominal gram emas dan secara otomatis mengurangi saldo emas yang tersedia.\n    *   Pengiriman emas akan dikirimkan dari Jakarta.\n    *   Proses penarikan fisik emas membutuhkan waktu 5 hari kerja, belum termasuk proses pengiriman (tergantung wilayah).\n    *   Setelah penjadwalan berhasil, tim Pluang akan menghubungi pengguna untuk panggilan video (video call) melalui Google Meet untuk konfirmasi. Pengguna wajib menggunakan email terdaftar dalam proses panggilan video tersebut. Apabila dalam 5 hari kerja pengguna belum berhasil melakukan penjadwalan untuk verifikasi, maka penarikan fisik akan dibatalkan dan pengguna perlu mengajukan kembali.\n    *   Apabila pengguna ingin membatalkan permintaan penarikan emas fisik, permohonan pembatalan wajib disampaikan via email ke tim terkait Pluang. Permohonan dapat dikonfirmasi maksimal dalam waktu 5 hari kerja sejak permintaan tarik fisik dikirimkan.\n3.  **Berikan Tautan Informasi Lebih Lanjut:** Arahkan pengguna ke artikel atau halaman FAQ terkait untuk informasi yang lebih lengkap. Contoh: 'Untuk informasi lebih lengkapnya kamu bisa cek di link berikut ini [URL Artikel Terkait Penarikan Emas Fisik]'\n\n**Catatan:** Pastikan untuk mengganti `[Nama Agent]` dengan nama agent yang bertugas dan `[URL Artikel Terkait Penarikan Emas Fisik]` dengan tautan yang relevan.",
+    "tags": [
+      "emas fisik",
+      "penarikan",
+      "withdrawal",
+      "gold",
+      "syarat",
+      "ketentuan",
+      "proses",
+      "verifikasi",
+      "biaya",
+      "pengiriman",
+      "pembatalan"
+    ],
+    "source_ticket_count": 82
+  },
+  {
+    "id": "kb_004",
+    "category": "Top-Up Gagal",
+    "title": "Panduan Penanganan Top-Up Berhasil (Cek Saldo)",
+    "content": "1. Sapa pelanggan dan sampaikan permohonan maaf atas ketidaknyamanan yang dialami.\n2. Lakukan pengecekan transaksi top up berdasarkan detail yang diberikan pelanggan (tanggal, nominal, metode pembayaran).\n3. Apabila hasil pengecekan menunjukkan status transaksi \"Sudah Berhasil\", informasikan detail transaksi tersebut kepada pelanggan.\n4. Mohon kesediaan pelanggan untuk melakukan pengecekan ulang pada saldo Pluang mereka.\n5. Tawarkan bantuan lebih lanjut jika saldo masih belum masuk setelah pengecekan.",
+    "tags": [
+      "top-up berhasil",
+      "cek saldo",
+      "transaksi sukses",
+      "pengecekan saldo"
+    ],
+    "source_ticket_count": 43
+  },
+  {
+    "id": "kb_005",
+    "category": "Top-Up Gagal",
+    "title": "Panduan Proses Pengembalian Dana Top-Up Gagal",
+    "content": "1. Sapa pelanggan dan sampaikan permohonan maaf atas kendala yang dialami.\n2. Informasikan bahwa pengembalian dana akan segera diproses.\n3. Sebutkan detail rekening tujuan pengembalian dana: Nama Pemilik Rekening, Nama Bank, Nomor Rekening, dan Nominal.\n4. Jelaskan ketentuan biaya transfer: Apabila rekening tujuan selain Bank Central Asia (BCA), akan dikenakan biaya transfer sesuai ketentuan bank (misal: Rp 6.500 hingga Rp 7.500) yang akan dikurangi dari nominal pengembalian dana.\n5. Informasikan estimasi waktu proses pengembalian dana: Paling lama 1 hari kerja sejak informasi ini diterima, namun tidak menutup kemungkinan dapat selesai lebih cepat.\n6. Mohon kesediaan pelanggan untuk menunggu dan melakukan pengecekan berkala pada rekening tujuan dan email terdaftar (apabila ada pembaruan akan disampaikan melalui email).\n7. Jika sebelumnya telah dikirimkan tautan pengisian form pengembalian dana, pastikan pelanggan telah mengisi dan mengkonfirmasi form tersebut.",
+    "tags": [
+      "pengembalian dana",
+      "refund",
+      "top-up gagal",
+      "biaya transfer",
+      "estimasi waktu",
+      "rekening tujuan"
+    ],
+    "source_ticket_count": 43
+  },
+  {
+    "id": "kb_006",
+    "category": "Top-Up Gagal",
+    "title": "Panduan Permintaan Data Tambahan Top-Up Gagal",
+    "content": "1. Sapa pelanggan dan sampaikan permohonan maaf atas ketidaknyamanan yang dialami.\n2. Jelaskan bahwa data tambahan diperlukan untuk melakukan pengecekan lebih lanjut terkait kendala top-up.\n3. Minta pelanggan untuk melampirkan data spesifik, contoh: Foto/screenshot bukti transfer/mutasi rekening yang menampilkan rekening sumber dan nominal transfer secara lengkap dalam 1 gambar/foto.\n4. Pastikan pelanggan memahami jenis data yang dibutuhkan dan pentingnya data tersebut untuk proses investigasi.\n5. Informasikan bahwa proses pengecekan akan dilanjutkan segera setelah data yang diminta diterima.",
+    "tags": [
+      "data tambahan",
+      "bukti transfer",
+      "mutasi rekening",
+      "pengecekan transaksi",
+      "top-up gagal",
+      "investigasi"
+    ],
+    "source_ticket_count": 43
+  },
+  {
+    "id": "kb_007",
+    "category": "Cashout Tertunda",
+    "title": "Penjelasan Status 'Dalam Proses' pada Penarikan Dana Pluang",
+    "content": "Sampaikan kepada pelanggan bahwa status 'Dalam Proses' berarti penarikan dana sedang diproses oleh bank pengirim. Jelaskan bahwa bank pengirim umumnya membutuhkan waktu tidak lebih dari 15 menit untuk memproses dana ke rekening tujuan. Informasikan bahwa penarikan dana yang diajukan pada jam downtime bank (pukul 22.00 - 05.00 WIB) mungkin membutuhkan waktu lebih lama, hingga maksimal 24 jam. Sarankan pelanggan untuk melakukan penarikan dana di luar jam downtime bank untuk proses yang lebih cepat. Minta pelanggan untuk menunggu hingga dana diterima di rekening bank mereka. Instruksikan pelanggan untuk menghubungi kembali jika dana belum diterima setelah 24 jam.",
+    "tags": [
+      "cashout tertunda",
+      "penarikan dana",
+      "status dalam proses",
+      "downtime bank",
+      "transfer bank",
+      "dana belum masuk"
+    ],
+    "source_ticket_count": 27
+  },
+  {
+    "id": "kb_008",
+    "category": "Cashout Tertunda",
+    "title": "Panduan Pemecahan Masalah Aplikasi Pluang untuk Kendala Penarikan Dana",
+    "content": "Sampaikan permohonan maaf atas ketidaknyamanan yang dialami pelanggan. Berikan langkah-langkah pemecahan masalah aplikasi yang dapat dilakukan pelanggan:\n1. Hapus cache dan cookies pada smartphone.\n2. Hapus data aplikasi Pluang melalui menu pengaturan aplikasi.\n3. Uninstall aplikasi Pluang.\n4. Restart smartphone.\n5. Download dan install kembali aplikasi Pluang.\n6. Coba jalankan kembali aplikasi Pluang dan login.\n7. Izinkan pengaturan aplikasi Pluang untuk mengakses kamera, kontak, dan video.\nJika kendala masih terjadi setelah langkah-langkah di atas, minta pelanggan untuk menyertakan data berikut:\n- Merek dan Tipe Smartphone.\n- Versi iOS/Android yang terinstal.\n- Screenshot versi aplikasi Pluang yang terinstal.\n- Video rekaman saat kendala terjadi.",
+    "tags": [
+      "troubleshooting",
+      "aplikasi error",
+      "penarikan dana gagal",
+      "clear cache",
+      "reinstall aplikasi",
+      "kendala teknis"
+    ],
+    "source_ticket_count": 27
+  },
+  {
+    "id": "kb_009",
+    "category": "Cashout Tertunda",
+    "title": "Prosedur Penarikan Dana untuk Pengguna Pluang di Bawah 17 Tahun",
+    "content": "Sampaikan permohonan maaf atas kendala penarikan dana yang dialami karena usia pengguna di bawah 17 tahun. Jelaskan bahwa Pluang akan membantu mengajukan proses verifikasi identitas sementara kepada tim terkait agar dana dapat ditarik. Minta pelanggan untuk melengkapi data berikut:\n- Foto Kartu Identitas Anak (KIA).\n- Foto selfie dengan memegang KIA.\nSetelah data lengkap diterima, informasikan bahwa pengajuan akan diproses oleh tim terkait dan pelanggan akan menerima informasi selanjutnya melalui email.",
+    "tags": [
+      "pengguna di bawah umur",
+      "KIA",
+      "verifikasi identitas",
+      "penarikan dana",
+      "aturan usia",
+      "cashout"
+    ],
+    "source_ticket_count": 27
+  },
+  {
+    "id": "kb_010",
+    "category": "Kendala Aplikasi",
+    "title": "Penanganan Kendala Aplikasi: Permintaan Data & Eskalasi",
+    "content": "Prosedur penanganan kendala aplikasi yang memerlukan pengumpulan data dari pelanggan untuk investigasi lebih lanjut dan eskalasi:\n\n1.  **Sapaan dan Permintaan Maaf**: Sapa pelanggan dengan ramah dan sampaikan permohonan maaf atas kendala yang dialami.\n2.  **Identifikasi Kebutuhan Data**: Jelaskan bahwa untuk pengecekan lebih lanjut, data spesifik diperlukan. Contoh data yang mungkin diminta:\n    *   Rentang periode riwayat transaksi yang diinginkan.\n    *   Video rekam layar atas kendala yang dialami.\n    *   Tangkapan layar (screenshot) pesan error atau tampilan aplikasi yang bermasalah.\n    *   Detail langkah-langkah yang dilakukan sebelum kendala muncul.\n3.  **Konfirmasi Penerimaan Data**: Setelah data diterima, informasikan kepada pelanggan bahwa laporan sedang dalam pengecekan.\n4.  **Eskalasi dan Informasi Tindak Lanjut**: Beri tahu pelanggan bahwa laporan telah dieskalasi ke tim terkait. Sampaikan bahwa informasi terbaru mengenai tindak lanjut akan dikirimkan melalui email yang terdaftar di Pluang. Sarankan pelanggan untuk memeriksa kotak masuk, folder spam, atau promosi email secara berkala.\n5.  **Permintaan Kesediaan Menunggu**: Mohon kesediaan pelanggan untuk menunggu proses tindak lanjut hingga informasi terbaru disampaikan.",
+    "tags": [
+      "kendala aplikasi",
+      "error aplikasi",
+      "bug aplikasi",
+      "laporan masalah",
+      "permintaan data",
+      "rekam layar",
+      "riwayat transaksi",
+      "eskalasi",
+      "tindak lanjut",
+      "email notifikasi"
+    ],
+    "source_ticket_count": 21
+  },
+  {
+    "id": "kb_011",
+    "category": "Kendala Aplikasi",
+    "title": "Penjelasan Mekanisme & Frekuensi Update Harga Emas Pluang",
+    "content": "Prosedur penjelasan mengenai mekanisme dan frekuensi pembaruan harga emas di aplikasi Pluang:\n\n1.  **Sapaan dan Permintaan Maaf**: Sapa pelanggan dan sampaikan permohonan maaf atas ketidaknyamanan atau kebingungan terkait harga emas.\n2.  **Informasi Umum**: Jelaskan bahwa harga emas di Pluang tidak selalu diperbarui secara *real-time* seperti pasar global karena mengacu pada beberapa sumber.\n3.  **Sumber Harga Emas**: Informasikan sumber-sumber harga emas yang digunakan Pluang:\n    *   **PT Pluang Emas Sejahtera**: Harga utama mengacu pada PT Pluang Emas Sejahtera sebagai Pedagang Fisik Emas Digital (memiliki izin 001/BAPPEBTI/P-ED/01/2022). Transaksi tercatat dan terjamin keamanannya oleh PT Kliring Berjangka Indonesia (Persero) sebagai kustodian.\n    *   **ANTAM**: Pluang juga mengacu pada harga ANTAM, yang umumnya diperbarui satu kali sehari.\n    *   **Harga Emas Global (XAU/USD)**: Sebagai referensi tambahan agar tetap kompetitif, Pluang juga mengikuti harga emas global (XAU/USD spot price).\n4.  **Frekuensi Update**: Sampaikan bahwa harga emas di aplikasi Pluang diperbarui setiap hari kerja (tidak termasuk Sabtu, Minggu, dan hari libur nasional). Perubahan harga akan langsung terlihat pada grafik harga emas di aplikasi.\n5.  **Cara Melihat Update Harga**: Informasikan bahwa pelanggan dapat melihat update harga emas langsung melalui aplikasi Pluang di menu pembelian emas pada tampilan grafik harga.\n6.  **Informasi Tambahan**: Jika ada pertanyaan spesifik mengenai harga emas ANTAM yang tidak update, sarankan pelanggan untuk menghubungi pihak ANTAM secara langsung.\n7.  **Referensi**: Berikan tautan ke artikel atau halaman website Pluang yang menjelaskan lebih detail mengenai mekanisme harga emas (contoh: [URL]).",
+    "tags": [
+      "harga emas",
+      "update harga",
+      "emas digital",
+      "Pluang Emas Sejahtera",
+      "ANTAM",
+      "XAU/USD",
+      "harga tidak real-time",
+      "frekuensi update",
+      "aplikasi Pluang",
+      "investasi emas"
+    ],
+    "source_ticket_count": 21
+  },
+  {
+    "id": "kb_012",
+    "category": "Kendala Aplikasi",
+    "title": "Informasi Gangguan Global Cloudflare & Dampaknya pada Pluang",
+    "content": "Prosedur penanganan pertanyaan terkait gangguan aplikasi yang disebabkan oleh gangguan global Cloudflare:\n\n1.  **Sapaan dan Permintaan Maaf**: Sapa pelanggan dan sampaikan permohonan maaf atas ketidaknyamanan yang dialami.\n2.  **Penyebab Gangguan**: Informasikan bahwa saat ini terjadi gangguan global pada Cloudflare yang berdampak pada berbagai layanan internet di seluruh dunia, termasuk beberapa mitra utama Pluang.\n3.  **Dampak pada Fitur Pluang**: Jelaskan fitur-fitur Pluang yang mungkin mengalami gangguan sementara:\n    *   **Layanan Top Up dan Cash Out**: Proses top up dan penarikan dana dapat tertunda atau sementara tidak tersedia.\n    *   **Limit Order di Futures dan Spot**: Eksekusi limit order dapat tertunda, gagal terpicu, atau mengalami keterlambatan sinkronisasi data.\n    *   **Layanan Lain yang Bergantung pada Cloudflare**: Beberapa halaman, API, atau proses *backend* mungkin memuat secara lambat atau tidak dapat diakses sementara.\n4.  **Indikasi Kendala**: Sebutkan beberapa pesan atau pengalaman yang mungkin dialami pelanggan sebagai akibat dari gangguan ini:\n    *   Pesan \"Tidak dapat memuat data\".\n    *   Pesan \"Layanan tidak tersedia\".\n    *   Keterlambatan konfirmasi transaksi.\n    *   Limit order tidak tereksekusi sesuai waktu.\n    *   Pengalaman aplikasi yang lebih lambat dari biasanya.\n5.  **Tindakan Pluang**: Jelaskan langkah-langkah yang sedang dilakukan oleh tim Pluang:\n    *   Tim terus memantau situasi secara *real-time*.\n    *   Bekerja sama dengan seluruh mitra terkait untuk memulihkan layanan secepat mungkin.\n6.  **Permintaan Kesabaran**: Mohon kesabaran pelanggan selama proses pemulihan layanan.",
+    "tags": [
+      "gangguan aplikasi",
+      "Cloudflare",
+      "gangguan global",
+      "top up",
+      "cash out",
+      "penarikan dana",
+      "limit order",
+      "futures",
+      "spot",
+      "aplikasi lambat",
+      "tidak dapat memuat data",
+      "layanan tidak tersedia",
+      "pemeliharaan sistem"
+    ],
+    "source_ticket_count": 21
+  },
+  {
+    "id": "kb_013",
+    "category": "Portfolio/Kalkulasi",
+    "title": "Prosedur Standar Pembukaan dan Penutupan Chat",
+    "content": "1.  **Sapaan Awal**: Sapa pelanggan dengan ramah, sebutkan nama agen, dan konfirmasi koneksi. Contoh: \"Selamat [pagi/siang/sore/malam], Kak. Saat ini Anda terhubung dengan Pluang.\"\n2.  **Permintaan Menunggu Pengecekan**: Informasikan bahwa agen akan melakukan pengecekan dan mohon kesediaan pelanggan untuk menunggu. Contoh: \"Kami akan melakukan pengecekan terlebih dahulu. Mohon kesediaannya untuk menunggu.\"\n3.  **Ucapan Terima Kasih atas Kesabaran**: Setelah pengecekan atau saat memberikan update, ucapkan terima kasih atas kesabaran pelanggan. Contoh: \"Terima kasih atas kesediaannya menunggu.\"\n4.  **Konfirmasi Kehadiran (Jika Tidak Ada Respon)**: Apabila pelanggan tidak merespon dalam waktu tertentu, kirim pesan untuk mengonfirmasi kehadiran. Contoh: \"Apakah Anda masih di dalam chat ini? Chat ini akan otomatis tertutup jika tidak ada respon dari Anda. Terima kasih.\"",
+    "tags": [
+      "sapaan",
+      "pembukaan chat",
+      "penutupan chat",
+      "menunggu",
+      "konfirmasi kehadiran",
+      "standar operasional"
+    ],
+    "source_ticket_count": 20
+  },
+  {
+    "id": "kb_014",
+    "category": "Portfolio/Kalkulasi",
+    "title": "Panduan Pengecekan Riwayat Saldo dan Total Investasi",
+    "content": "1.  **Informasi Total Top Up Saldo**: Berikan informasi total top up saldo pelanggan jika tersedia di sistem. Contoh: \"Jika kami cek di sistem, untuk jumlah top up saldo Anda selama di Pluang adalah sebesar [Jumlah].\"\n2.  **Panduan Pengecekan Riwayat Saldo Manual**: Arahkan pelanggan untuk melihat riwayat transaksi saldo secara mandiri:\n    *   Buka menu \"Saldo (Wallet)\".\n    *   Klik ikon di pojok kanan atas.\n    *   Pilih tab \"Saldo\".\n    *   Jelaskan bahwa halaman ini hanya menampilkan seluruh transaksi top up dan penarikan dana yang Anda lakukan.\n3.  **Panduan Pengecekan Total Modal Investasi**: Arahkan pelanggan untuk melihat total modal investasi:\n    *   Buka halaman \"Portofolio Ringkasan\".\n    *   Lihat bagian \"Total Investasi\".\n4.  **Opsi Permintaan Data Rinci**: Jika pelanggan membutuhkan data yang lebih rinci, tawarkan opsi untuk mengajukan permintaan penarikan data kepada kami.",
+    "tags": [
+      "riwayat saldo",
+      "total investasi",
+      "top up",
+      "wallet",
+      "portofolio",
+      "data transaksi",
+      "kalkulasi",
+      "modal investasi"
+    ],
+    "source_ticket_count": 20
+  },
+  {
+    "id": "kb_015",
+    "category": "Portfolio/Kalkulasi",
+    "title": "Penanganan Kendala yang Membutuhkan Data Tambahan atau Pengecekan Lanjut",
+    "content": "1.  **Pengakuan dan Permintaan Maaf**: Akui kendala yang dialami pelanggan dan sampaikan permohonan maaf atas ketidaknyamanan. Contoh: \"Mohon maaf atas ketidaknyamanan yang Anda alami terkait [deskripsi singkat kendala].\"\n2.  **Pengecekan Laporan Sebelumnya (Jika Ada)**: Jika kendala pernah dilaporkan sebelumnya, informasikan bahwa laporan tersebut sedang dalam proses. Contoh: \"Kami cek sebelumnya Anda sudah melaporkan kendala yang sama. Mohon kesediaan Anda menunggu terlebih dahulu.\"\n3.  **Permintaan Data Tambahan**: Untuk pengecekan lebih lanjut, minta data atau bukti pendukung yang relevan dari pelanggan. Contoh:\n    *   \"Agar dapat dilakukan pengecekan lebih lanjut, mohon informasikan data berikut:\n        *   Screenshot riwayat transaksi terkait.\n        *   Screenshot riwayat saldo yang terpotong (jika relevan).\n        *   Merk dan tipe smartphone (jika relevan dengan kendala aplikasi).\"\n    *   \"Kami nantikan kelengkapan datanya.\"\n4.  **Informasi Proses Penanganan**: Jelaskan proses yang akan dilakukan, terutama jika melibatkan pihak ketiga atau membutuhkan waktu. Contoh: \"Untuk pembatalan limit order pada saham AS yang Anda ajukan, tidak realtime dibatalkannya karena akan diproses terlebih dahulu melalui Alpaca sebagai broker luar negeri.\"\n5.  **Permintaan Menunggu Update**: Mohon kesediaan pelanggan untuk menunggu update informasi selanjutnya. Contoh: \"Mohon kesediaan Anda untuk menunggu update informasi selanjutnya.\"",
+    "tags": [
+      "kendala",
+      "verifikasi",
+      "data tambahan",
+      "screenshot",
+      "pengecekan",
+      "proses",
+      "laporan",
+      "auto invest",
+      "pembatalan transaksi",
+      "broker"
+    ],
+    "source_ticket_count": 20
+  },
+  {
+    "id": "kb_016",
+    "category": "Kendala Transaksi",
+    "title": "Penanganan Kendala Transaksi: Permintaan Bukti & Detail",
+    "content": "Prosedur standar untuk agen saat pelanggan melaporkan kendala transaksi dan diperlukan bukti atau detail tambahan untuk investigasi lebih lanjut:\n\n1.  Sapa pelanggan dengan ramah dan sampaikan permohonan maaf atas ketidaknyamanan yang dialami.\n2.  Jelaskan bahwa untuk melakukan pengecekan lebih lanjut, tim membutuhkan bukti atau detail transaksi dari pelanggan.\n3.  Sebutkan jenis bukti yang diperlukan secara spesifik, disesuaikan dengan jenis kendala yang dilaporkan:\n    *   Video rekaman layar transaksi yang dilakukan hingga kendala terjadi.\n    *   Foto/screenshot bukti transfer/mutasi rekening yang menampilkan rekening sumber dan nominal transfer secara lengkap dalam satu gambar/foto.\n    *   Screenshot kendala yang dialami (contoh: tidak bisa mengakses tombol jual, pesan error).\n4.  Informasikan bahwa setelah bukti diterima, tim akan segera memproses pengecekan.\n5.  Tanyakan apakah ada hal lain yang dapat dibantu setelah instruksi diberikan.",
+    "tags": [
+      "kendala transaksi",
+      "bukti transfer",
+      "screenshot",
+      "video rekaman",
+      "pengecekan transaksi",
+      "investigasi"
+    ],
+    "source_ticket_count": 17
+  },
+  {
+    "id": "kb_017",
+    "category": "Kendala Transaksi",
+    "title": "Kebijakan Transaksi Saham AS Melalui Fitur Pocket",
+    "content": "Prosedur standar untuk agen saat pelanggan menanyakan atau mengalami kendala terkait transaksi pembelian/penjualan Saham AS melalui fitur Pocket:\n\n1.  Sapa pelanggan dengan ramah dan sampaikan permohonan maaf atas ketidaknyamanan yang dialami.\n2.  Informasikan bahwa order pembelian ataupun penjualan Saham AS yang dibuat melalui fitur Pocket tidak dapat dibatalkan, meskipun statusnya belum tereksekusi.\n3.  Tekankan pentingnya bagi pelanggan untuk mempertimbangkan dengan cermat sebelum melakukan transaksi melalui fitur Pocket.\n4.  Jelaskan bahwa jika transaksi pembelian aset saham AS sebelumnya dilakukan melalui fitur Pocket, maka penjualan aset tersebut juga hanya dapat dilakukan melalui menu Pocket.\n5.  Jika tersedia, berikan tautan informasi selengkapnya mengenai kebijakan ini kepada pelanggan.\n6.  Tanyakan apakah ada hal lain yang ingin ditanyakan terkait informasi yang telah disampaikan.",
+    "tags": [
+      "saham AS",
+      "Pocket",
+      "pembatalan transaksi",
+      "jual saham",
+      "beli saham",
+      "kebijakan transaksi"
+    ],
+    "source_ticket_count": 17
+  },
+  {
+    "id": "kb_018",
+    "category": "Kendala Transaksi",
+    "title": "Penanganan Kendala Transaksi Akibat Gangguan Sistem Eksternal",
+    "content": "Prosedur standar untuk agen saat pelanggan melaporkan kendala transaksi (misalnya kesulitan penarikan dana) yang diketahui disebabkan oleh gangguan sistem berskala luas atau faktor eksternal:\n\n1.  Sapa pelanggan dengan ramah dan sampaikan permohonan maaf atas ketidaknyamanan yang dialami.\n2.  Informasikan bahwa kendala yang dialami pelanggan telah diterima dan terdapat laporan serupa dari pengguna lain.\n3.  Jelaskan penyebab kendala secara umum, misalnya: \"Saat ini sedang terjadi gangguan global pada Cloudflare yang memengaruhi berbagai layanan internet di seluruh dunia, termasuk beberapa mitra utama Pluang.\" (Sesuaikan penjelasan dengan penyebab aktual).\n4.  Sampaikan bahwa tim terkait sedang berupaya menyelesaikan masalah secepat mungkin.\n5.  Berikan jaminan keamanan transaksi pelanggan dan tegaskan bahwa keamanan serta kenyamanan pengguna adalah prioritas utama Pluang.\n6.  Mohon kesabaran pelanggan dan sarankan untuk melakukan pengecekan secara berkala melalui aplikasi Pluang.\n7.  Tanyakan apakah ada hal lain yang dapat dibantu.",
+    "tags": [
+      "gangguan sistem",
+      "penarikan dana",
+      "Cloudflare",
+      "masalah teknis",
+      "transaksi tertunda",
+      "keamanan transaksi"
+    ],
+    "source_ticket_count": 17
+  },
+  {
+    "id": "kb_019",
+    "category": "Manajemen Akun",
+    "title": "Panduan Penonaktifan Akun Pluang",
+    "content": "Untuk permintaan penonaktifan akun Pluang, perlu diketahui bahwa akun investasi tidak dapat dihapus secara permanen, namun dapat dinonaktifkan. Setelah akun dinonaktifkan, semua data yang terdaftar seperti email, nomor handphone, dan Nomor Induk Kependudukan (NIK) tidak dapat digunakan kembali untuk pendaftaran akun Pluang lainnya, karena satu data identitas hanya dapat didaftarkan pada satu akun Pluang.\n\nProsedur Penonaktifan Akun:\n\n1.  Identifikasi Jenis Perangkat: Mohon konfirmasi apakah Anda pengguna perangkat Android atau iOS.\n\n2.  Untuk Pengguna iOS:\n    *   Penonaktifan akun dapat dilakukan langsung melalui aplikasi Pluang.\n    *   Langkah-langkah:\n        *   Masuk ke menu “Akun”.\n        *   Pilih “Data Pribadi”.\n        *   Pilih “Hapus Akun”.\n        *   Pilih “Hapus Akun” kembali.\n        *   Jika masih memiliki aset atau saldo pada akun Pluang, mohon jual aset, cairkan saldo, dan nonaktifkan semua transaksi autodebet sebelum melanjutkan. Jika tidak ada saldo, Anda dapat langsung memilih “Mengerti”.\n\n3.  Untuk Pengguna Android:\n    *   Penonaktifan akun akan diproses melalui email dengan prosedur verifikasi.\n    *   Penting: Disarankan untuk mengosongkan saldo Pluang yang dimiliki terlebih dahulu. Saldo yang tersisa setelah akun dinonaktifkan akan hangus.\n    *   Mohon lengkapi data-data berikut untuk proses verifikasi:\n        *   Alasan penonaktifan akun.\n        *   Foto KTP terbaru.\n        *   Foto Selfie dengan KTP.\n        *   Konfirmasi persetujuan dengan mengetik “Setuju”.",
+    "tags": [
+      "penonaktifan akun",
+      "hapus akun",
+      "deaktivasi akun",
+      "akun pluang",
+      "data pribadi",
+      "android",
+      "ios",
+      "saldo hangus",
+      "verifikasi"
+    ],
+    "source_ticket_count": 16
+  },
+  {
+    "id": "kb_020",
+    "category": "Manajemen Akun",
+    "title": "Informasi Lengkap Mengenai Pluang Plus",
+    "content": "Pluang Plus adalah layanan prioritas eksklusif yang dirancang bagi pelanggan setia Pluang untuk memperkaya pengalaman investasi dan trading. Dengan menjadi Member Pluang Plus, Anda dapat menikmati berbagai keuntungan dan layanan premium.\n\nKeuntungan Menjadi Member Pluang Plus:\n*   Layanan pelanggan yang lebih cepat dan responsif.\n*   Biaya transaksi yang lebih rendah.\n*   Pengalaman trading dengan interaksi komunitas 360°.\n*   Akses ke Over-the-Counter Foreign Exchange (OTC FX) untuk IDR dengan nilai tukar yang kompetitif dan bebas biaya transaksi.\n*   USD Yield Tertinggi di Indonesia.\n*   Biaya Trading Saham AS hanya 0,2% per transaksi saham AS.\n*   Biaya Leverage Harian Lebih Rendah (untuk fitur Leverage) hanya 0,0132%.\n\nPersyaratan:\nUntuk menjadi Member Pluang Plus, Anda perlu memiliki setoran Modal Investasi Bersih minimal [AMOUNT].\n\nBiaya:\nTidak ada biaya tambahan yang dikenakan untuk menjadi Member Pluang Plus.\n\nInformasi Lebih Lanjut:\nUntuk informasi lebih lengkap mengenai Pluang Plus, Anda dapat mengakses tautan berikut: [URL].",
+    "tags": [
+      "pluang plus",
+      "member prioritas",
+      "layanan premium",
+      "keuntungan investasi",
+      "biaya transaksi",
+      "leverage",
+      "usd yield",
+      "modal investasi"
+    ],
+    "source_ticket_count": 16
+  },
+  {
+    "id": "kb_021",
+    "category": "Manajemen Akun",
+    "title": "Prosedur Verifikasi Data Akun untuk Keamanan",
+    "content": "Untuk memastikan keamanan akun Anda dan memproses permintaan terkait manajemen akun, kami memerlukan verifikasi data pribadi. Prosedur ini penting untuk melindungi informasi Anda dan mencegah akses tidak sah.\n\nData yang Diperlukan untuk Verifikasi:\nMohon lampirkan data berikut agar kami dapat melakukan pengecekan:\n*   Nama lengkap sesuai Kartu Tanda Penduduk (KTP).\n*   Foto KTP terbaru yang jelas dan tidak buram.\n\nPastikan data yang Anda berikan akurat dan sesuai dengan data yang terdaftar pada akun Pluang Anda.",
+    "tags": [
+      "verifikasi akun",
+      "data pribadi",
+      "ktp",
+      "keamanan akun",
+      "konfirmasi identitas",
+      "cek data"
+    ],
+    "source_ticket_count": 16
+  },
+  {
+    "id": "kb_022",
+    "category": "Perubahan Data Akun",
+    "title": "Penanganan Awal & Permintaan Data Perubahan Data Akun",
+    "content": "1. Sapaan & Konfirmasi: Sapa pelanggan dengan ramah dan konfirmasi bahwa Anda telah menerima laporan terkait perubahan data akun (misalnya, perubahan nama, kendala awal perubahan nomor handphone).\n2. Permintaan Data Awal: Untuk memproses permohonan atau melakukan pengecekan lebih lanjut, mohon informasikan data berikut:\n    * Untuk perubahan nama: Foto KTP asli yang jelas dan tidak buram.\n    * Untuk perubahan nomor handphone (jika ada kendala awal): Nomor handphone baru yang ingin digunakan.\n    * Untuk kendala verifikasi wajah: Deskripsi kendala yang dialami atau screenshot/video kendala.\n3. Informasi Proses: Sampaikan bahwa data akan diteruskan ke tim terkait untuk pengecekan lebih lanjut dan pelanggan akan diinformasikan mengenai status permohonan.\n4. Penutup: Mohon kesediaan pelanggan untuk menunggu proses pengecekan.",
+    "tags": [
+      "perubahan data",
+      "ganti nama",
+      "ganti nomor HP",
+      "verifikasi",
+      "data akun",
+      "KTP",
+      "pengecekan"
+    ],
+    "source_ticket_count": 10
+  },
+  {
+    "id": "kb_023",
+    "category": "Perubahan Data Akun",
+    "title": "Panduan Perubahan Nomor Handphone Terdaftar via Aplikasi Pluang",
+    "content": "1. Informasi Prosedur Mandiri: Sampaikan kepada pelanggan bahwa perubahan nomor handphone terdaftar dapat diajukan secara mandiri melalui aplikasi Pluang.\n2. Langkah-langkah Aplikasi: Berikan panduan langkah-langkah berikut:\n    * Login ke aplikasi Pluang, lalu buka menu \"Akun\".\n    * Gulir ke bawah hingga menemukan menu \"Pengaturan\", pilih \"Ubah Nomor Telepon\".\n    * Pilih alasan mengapa ingin mengubah nomor telepon.\n    * Baca catatan penting yang perlu diketahui.\n    * Ikuti petunjuk untuk mengambil foto selfie verifikasi.\n3. Link Langsung (Opsional): Jika tersedia, berikan tautan langsung ke formulir perubahan nomor telepon di aplikasi atau web.\n4. Penanganan Kendala: Apabila pelanggan mengalami kendala saat melakukan perubahan melalui aplikasi, minta pelanggan untuk menghubungi kembali dengan melampirkan:\n    * Nomor handphone terbaru yang ingin digunakan.\n    * Video rekam layar atau screenshot kendala yang dialami saat proses perubahan nomor handphone.",
+    "tags": [
+      "ganti nomor HP",
+      "aplikasi Pluang",
+      "self-service",
+      "panduan",
+      "nomor telepon",
+      "verifikasi wajah"
+    ],
+    "source_ticket_count": 10
+  },
+  {
+    "id": "kb_024",
+    "category": "Perubahan Data Akun",
+    "title": "Prosedur Perubahan Nomor Handphone dengan Verifikasi Lanjutan",
+    "content": "1. Identifikasi Kasus: Prosedur ini berlaku untuk permohonan perubahan nomor handphone terdaftar, terutama jika nomor handphone lama sudah kadaluarsa atau tidak aktif, atau jika proses verifikasi mandiri di aplikasi mengalami kegagalan berulang.\n2. Permintaan Data Verifikasi Lanjutan: Untuk dapat melakukan pengecekan dan pengajuan perubahan, mohon kesediaan pelanggan untuk melengkapi data-data verifikasi berikut:\n    * Foto kartu identitas KTP asli yang terlihat jelas dan tidak buram.\n    * Foto selfie dengan memegang KTP asli secara jelas.\n    * Video verifikasi dengan memegang KTP secara jelas (tidak terpotong atau buram) sambil menyebutkan:\n        * Nama lengkap sesuai KTP.\n        * Alamat email terdaftar di Pluang.\n        * Nomor handphone terdaftar di Pluang (yang lama).\n        * Tempat dan tanggal lahir sesuai KTP.\n        * Kemudian mengucapkan kalimat: “Saya mengajukan perubahan nomor handphone terdaftar pada aplikasi Pluang”.\n    * Alasan perubahan nomor handphone.\n    * Nomor handphone terbaru yang ingin digunakan.\n3. Informasi Proses: Sampaikan bahwa data yang telah lengkap akan diajukan ke tim terkait untuk pengecekan dan proses lebih lanjut. Mohon kesediaan pelanggan untuk menunggu informasi selanjutnya.",
+    "tags": [
+      "ganti nomor HP",
+      "nomor tidak aktif",
+      "verifikasi lanjutan",
+      "KTP",
+      "selfie KTP",
+      "video verifikasi",
+      "data akun",
+      "escalation"
+    ],
+    "source_ticket_count": 10
+  },
+  {
+    "id": "kb_025",
+    "category": "Kendala Login/OTP",
+    "title": "Panduan Penanganan Kendala Reset PIN dan Verifikasi Email",
+    "content": "Langkah-langkah penanganan:\n1.  **Konfirmasi Kendala**: Tanyakan kepada pengguna apakah kendala yang dialami adalah Reset PIN.\n2.  **Informasi Reset PIN Mandiri**: Sampaikan bahwa Reset PIN dapat dilakukan secara mandiri melalui aplikasi Pluang. Tekankan bahwa Reset PIN mandiri memerlukan alamat email yang sudah terverifikasi di Pluang. Jika pengguna salah memasukkan PIN 10 kali berturut-turut dan akun terblokir, informasikan untuk menunggu 24 jam setelah percobaan terakhir sebelum mencoba kembali. Sebutkan prasyarat untuk Reset PIN mandiri: aplikasi versi terbaru dan email terdaftar sudah terverifikasi.\n3.  **Pengecekan Status Email**: Lakukan pengecekan apakah alamat email pengguna sudah terdaftar atau terverifikasi di sistem Pluang.\n4.  **Jika Email Belum Terdaftar/Terverifikasi**: Informasikan bahwa email pengguna belum terdaftar/terverifikasi. Tawarkan bantuan untuk melengkapi/memverifikasi alamat email. Minta pengguna untuk melampirkan data berikut:\n    *   Alamat email aktif yang ingin digunakan selanjutnya.\n    *   Foto KTP terbaru.\n    *   Foto selfie dengan memegang KTP.\n    *   Sistem Operasi yang digunakan (iOS/Android).\n    *   Merek dan Jenis perangkat yang digunakan.\n    Setelah data diterima, sampaikan bahwa proses pengecekan lebih lanjut akan dilakukan oleh tim terkait dan pengguna akan diinformasikan melalui email terdaftar.\n5.  **Jika Email Sudah Terdaftar/Terverifikasi**: Pandu pengguna untuk melakukan Reset PIN secara mandiri melalui aplikasi.",
+    "tags": [
+      "Reset PIN",
+      "Lupa PIN",
+      "Verifikasi Email",
+      "Email Belum Terdaftar",
+      "Blokir Akun",
+      "Login"
+    ],
+    "source_ticket_count": 7
+  },
+  {
+    "id": "kb_026",
+    "category": "Kendala Login/OTP",
+    "title": "Panduan Penanganan Kendala Login Perangkat Baru dan Verifikasi Keamanan Akun",
+    "content": "Langkah-langkah penanganan:\n1.  **Konfirmasi Kendala**: Tanyakan apakah pengguna sedang mencoba login di perangkat baru.\n2.  **Penjelasan Fitur Keamanan Akun**: Informasikan bahwa Pluang memiliki fitur \"Account Security\" yang mengharuskan verifikasi lanjutan saat login di perangkat baru. Jelaskan bahwa verifikasi lanjutan meliputi pencocokan wajah pemilik perangkat baru dengan data KTP dan selfie yang ada di sistem Pluang.\n3.  **Penawaran Verifikasi Manual**: Sampaikan bahwa jika pengguna mengalami kendala dalam verifikasi mandiri, tim terkait dapat membantu melakukan verifikasi secara manual melalui panggilan video.\n4.  **Permintaan Data untuk Verifikasi Manual/Escalasi**: Minta pengguna untuk melampirkan data berikut agar dapat diproses lebih lanjut:\n    *   Sistem Operasi (iOS/Android) perangkat lama.\n    *   Sistem Operasi (iOS/Android) perangkat baru.\n    *   Merek dan Jenis perangkat lama.\n    *   Merek dan Jenis perangkat baru.\n    *   Screenshot notifikasi kendala yang dialami.\n    *   Alasan melakukan verifikasi perangkat baru (misalnya: ganti HP, HP hilang, dll.).\n5.  **Proses Escalasi**: Setelah data diterima, informasikan bahwa laporan akan disampaikan kepada tim terkait untuk pengecekan lebih lanjut. Sampaikan bahwa pengguna akan diinformasikan mengenai perkembangan melalui email yang terdaftar.",
+    "tags": [
+      "Login Perangkat Baru",
+      "Account Security",
+      "Verifikasi Wajah",
+      "Pengenalan Wajah",
+      "Kendala Login",
+      "Perangkat Baru",
+      "Verifikasi Manual"
+    ],
+    "source_ticket_count": 7
+  },
+  {
+    "id": "kb_027",
+    "category": "Transaksi Crypto Tidak Muncul",
+    "title": "Penanganan Transaksi Kripto Tidak Muncul (Investigasi Detail)",
+    "content": "Mohon maaf atas ketidaknyamanan yang Anda alami terkait transaksi kripto yang tidak muncul. Untuk membantu kami melakukan pengecekan dan penanganan lebih lanjut, mohon kesediaan Anda untuk melengkapi data-data berikut:\n\n1.  **Nama Koin:** Sebutkan nama aset kripto yang dimaksud.\n2.  **Tag (khusus XRP dan EOS):** Jika berlaku, informasikan tag atau memo yang digunakan.\n3.  **Jaringan yang Digunakan:** Informasikan jaringan blockchain yang digunakan untuk transaksi (misalnya, ERC-20, BEP-20, Solana, dll.).\n4.  **Transaction Hash/Link Block Explorer:** Salin dan tempel transaction hash atau tautan ke block explorer transaksi Anda.\n5.  **Wallet Address Penerima (dalam bentuk teks):** Salin dan tempel alamat wallet penerima secara lengkap.\n6.  **Screenshot Wallet Address Penerima:** Lampirkan tangkapan layar alamat wallet penerima yang menampilkan barcode serta jaringan yang digunakan.\n7.  **Screenshot Detail Transaksi dari Platform Pengirim:** Lampirkan tangkapan layar yang menunjukkan detail transaksi berhasil dari platform tempat Anda mengirim kripto.\n8.  **Screenshot Riwayat Transaksi di Pluang:** Lampirkan tangkapan layar dari riwayat transaksi di aplikasi Pluang yang menunjukkan aset belum diterima.\n\nData yang lengkap akan sangat membantu mempercepat proses investigasi kami.",
+    "tags": [
+      "transaksi kripto",
+      "kripto tidak muncul",
+      "aset hilang",
+      "investigasi transaksi",
+      "transaction hash",
+      "wallet address",
+      "screenshot transaksi",
+      "crypto missing"
+    ],
+    "source_ticket_count": 6
+  },
+  {
+    "id": "kb_028",
+    "category": "Transaksi Crypto Tidak Muncul",
+    "title": "Informasi Aset Kripto Delisting: Kebijakan Penjualan & Transfer",
+    "content": "Mohon maaf atas ketidaknyamanan terkait aset kripto yang mengalami delisting. Dapat kami informasikan mengenai kebijakan Pluang terkait aset kripto yang didelisting:\n\n1.  **Tidak Ada Penjualan Otomatis (Force Sell/Auto Sell):** Pluang tidak memberlakukan penjualan paksa atau otomatis (force sell/auto sell) untuk aset kripto yang didelisting.\n2.  **Opsi Transfer Aset:** Pengguna memiliki opsi untuk melakukan transfer aset kripto yang didelisting ke platform atau exchange lain yang masih mendukung koin tersebut.\n3.  **Batas Waktu Transfer:** Akan ada batas waktu tertentu untuk proses transfer aset. Mohon periksa detail informasi pada masing-masing aset di aplikasi Pluang untuk mengetahui batas waktu pengiriman yang spesifik.\n\nKami menyarankan Anda untuk segera melakukan transfer aset ke platform lain sebelum batas waktu yang ditentukan berakhir.",
+    "tags": [
+      "delisting kripto",
+      "aset delisting",
+      "auto sell",
+      "force sell",
+      "transfer kripto",
+      "kebijakan kripto",
+      "penjualan aset"
+    ],
+    "source_ticket_count": 6
+  },
+  {
+    "id": "kb_029",
+    "category": "Saran/Feedback",
+    "title": "Penanganan Saran dan Masukan Pengguna",
+    "content": "Berikut adalah panduan untuk menangani saran dan masukan dari pengguna:\n\n1.  **Pembukaan Interaksi**: Sapa pengguna dengan ramah, sebutkan waktu, dan identifikasi diri sebagai agen. Contoh: \"Hai Kak Selamat [Waktu], saat ini kamu terhubung dengan [Nama Agen] :)\"\n2.  **Ucapan Terima Kasih**: Sampaikan apresiasi atas saran atau masukan yang diberikan pengguna. Tekankan bahwa masukan tersebut sangat berharga bagi Pluang. Contoh: \"Kami ucapkan terima kasih atas saran dan masukan yang kamu berikan, masukan kamu sangat berarti untuk kami.\"\n3.  **Komitmen Peninjauan**: Informasikan bahwa masukan akan disampaikan kepada tim terkait untuk menjadi bahan pertimbangan dan pengembangan aplikasi. Contoh: \"Masukan kamu akan kami bantu sampaikan kepada tim terkait untuk menjadi bahan pertimbangan agar Pluang dapat selalu memberikan yang terbaik ke depannya.\"\n4.  **Penekanan pada Kenyamanan Pengguna**: Tegaskan kembali bahwa kenyamanan dan pengalaman pengguna adalah prioritas utama Pluang. Contoh: \"Tentunya kenyamanan kamu sebagai pengguna aplikasi Pluang menjadi prioritas penting bagi kami untuk terus menghadirkan aplikasi yang lengkap dan mudah diakses oleh penggunanya.\"\n5.  **Penanganan Masukan Spesifik (Opsional)**: Jika masukan berkaitan dengan fitur yang sedang dalam pengembangan atau dipertimbangkan, berikan informasi yang relevan tanpa janji pasti. Contoh: \"Baik Kak, jika nantinya [nama fitur] tersedia di Pluang, tentunya kami akan informasikan ke seluruh pengguna Pluang.\"\n6.  **Penutupan Interaksi**: Tanyakan apakah ada hal lain yang bisa dibantu, dan jika tidak, akhiri percakapan dengan sopan. Contoh: \"Baik, Kak. Apakah ada hal lain yang dapat kami bantu? Apabila tidak ada pertanyaan lain, maka percakapan ini kami akhiri ya. Selalu jaga kesehatan ya, Kak.\" Atau \"Kami izin untuk menutup tiket ini ya Kak. Terima kasih atas kerja sama kamu.\"",
+    "tags": [
+      "saran",
+      "masukan",
+      "feedback",
+      "pengembangan",
+      "prioritas pengguna",
+      "escalation",
+      "penutupan chat"
+    ],
+    "source_ticket_count": 5
+  },
+  {
+    "id": "kb_030",
+    "category": "Saran/Feedback",
+    "title": "Prosedur Pembukaan dan Penutupan Chat Standar",
+    "content": "Berikut adalah panduan untuk prosedur pembukaan dan penutupan chat standar:\n\n1.  **Pembukaan Chat**: Sapa pengguna dengan ramah, sebutkan waktu, dan identifikasi diri sebagai agen. Contoh: \"Hai Kak Selamat [Waktu], saat ini kamu terhubung dengan [Nama Agen] :)\"\n2.  **Konfirmasi Kehadiran Pengguna**: Setelah memberikan informasi atau menunggu respons, pastikan pengguna masih aktif dalam percakapan. Contoh: \"Apakah Anda masih di dalam chat ini? Chat ini akan otomatis tertutup jika tidak ada respon dari Anda. Terima kasih.\"\n3.  **Penawaran Bantuan Lanjutan**: Sebelum menutup chat, tanyakan apakah ada hal lain yang memerlukan bantuan. Contoh: \"Baik, Kak. Apakah ada hal lain yang dapat kami bantu?\" atau \"Apakah masih ada yang bisa kami bantu lagi kak?\"\n4.  **Penutupan Chat**: Jika tidak ada pertanyaan lebih lanjut atau pengguna tidak merespons, informasikan bahwa percakapan akan diakhiri. Contoh: \"Baik, Kak. Apabila tidak ada pertanyaan lain maka percakapan ini kami akhiri ya. Selalu jaga kesehatan ya, Kak. :)\" atau \"Apabila tidak ada balasan dari kamu, kami izin menutup tiket ini ya kak. Terima kasih atas kerja sama kamu.\"",
+    "tags": [
+      "greeting",
+      "pembukaan chat",
+      "penutupan chat",
+      "konfirmasi kehadiran",
+      "follow-up",
+      "standar operasional"
+    ],
+    "source_ticket_count": 5
+  },
+  {
+    "id": "kb_031",
+    "category": "Penutupan Akun",
+    "title": "Prosedur Penonaktifan Akun Pluang (Tidak Dapat Dihapus Permanen)",
+    "content": "Sesuai dengan peraturan perundangan yang berlaku, Pluang wajib mendokumentasikan data pribadi pengguna selama minimal 5 (lima) tahun. Oleh karena itu, akun investasi Pluang tidak dapat dihapus secara permanen, namun dapat dinonaktifkan.\n\n**Kondisi Setelah Penonaktifan Akun:**\nSetelah akun Anda dinonaktifkan, semua data yang telah didaftarkan pada akun tersebut (seperti alamat email, nomor telepon seluler, dan data nomor identitas) tidak akan dapat digunakan kembali untuk pendaftaran akun Pluang baru. Hal ini karena satu data identitas hanya dapat didaftarkan pada satu akun Pluang saja.\n\n**Prosedur Penonaktifan Akun:**\n\n1.  **Untuk Pengguna iOS:**\n    Saat ini, Pluang telah menyediakan fitur Penonaktifan Akun langsung pada aplikasi Pluang Anda. Silakan akses fitur tersebut melalui aplikasi untuk melakukan penonaktifan secara mandiri.\n\n2.  **Untuk Pengguna Android:**\n    Penonaktifan akun akan dibantu melalui prosedur verifikasi oleh tim Customer Service. Sebelum mengajukan penonaktifan akun, sangat disarankan untuk mengosongkan terlebih dahulu seluruh saldo yang dimiliki di Pluang. Saldo yang masih tersisa setelah akun berhasil dinonaktifkan akan hangus dan tidak dapat dikembalikan.\n\n    Apabila Anda yakin untuk melanjutkan proses penonaktifan akun dengan saldo yang masih tersisa, mohon lengkapi data-data berikut untuk proses verifikasi:\n    *   Foto KTP terbaru (pastikan jelas dan tidak buram)\n\n**Penting:** Pastikan Anda telah memahami konsekuensi penonaktifan akun, terutama terkait penggunaan kembali data identitas dan potensi hangusnya saldo jika tidak dikosongkan.",
+    "tags": [
+      "penutupan akun",
+      "hapus akun",
+      "nonaktifkan akun",
+      "deaktivasi akun",
+      "aturan investasi",
+      "data pribadi",
+      "saldo hangus",
+      "iOS",
+      "Android",
+      "verifikasi akun"
+    ],
+    "source_ticket_count": 4
+  },
+  {
+    "id": "kb_032",
+    "category": "Pengaturan Akun",
+    "title": "Panduan Mengubah Alamat Email Terdaftar di Aplikasi Pluang",
+    "content": "Untuk mengubah alamat email yang terdaftar di aplikasi Pluang, ikuti langkah-langkah berikut:\n1. Buka aplikasi Pluang Anda.\n2. Masuk ke bagian \"Akun\" dan gulir ke bawah ke bagian \"Pengaturan\".\n3. Pilih \"Privasi & Keamanan\".\n4. Pilih \"Ubah Alamat Email\".\n5. Masukkan PIN akun Pluang Anda.\n6. Masukkan kode OTP yang akan dikirimkan ke nomor handphone terdaftar Anda di Pluang.\n7. Masukkan nomor NIK KTP Anda dan alamat email baru yang ingin Anda daftarkan di Pluang. Pastikan alamat email tersebut aktif.\n8. Klik \"Lanjutkan\" atau \"Continue\".\n9. Tim Pluang akan mengirimkan email konfirmasi ke alamat email baru Anda dalam waktu 24 jam.\n10. Setelah email konfirmasi diterima, silakan klik tautan verifikasi dari tim Pluang untuk menyelesaikan perubahan.",
+    "tags": [
+      "ubah email",
+      "ganti email",
+      "alamat email",
+      "pengaturan akun",
+      "privasi",
+      "keamanan",
+      "verifikasi email"
+    ],
+    "source_ticket_count": 3
+  },
+  {
+    "id": "kb_033",
+    "category": "Transaksi Tertunda",
+    "title": "Estimasi Waktu Proses Pembelian Reksadana",
+    "content": "Untuk transaksi pembelian Reksadana, estimasi waktu proses dapat bervariasi tergantung pada waktu konfirmasi transaksi. Mohon informasikan kepada nasabah estimasi berikut:\n\n- Konfirmasi pembelian antara pukul 00.00-12.59 WIB: Membutuhkan waktu estimasi 1 hari kerja bursa, tidak termasuk hari Sabtu, Minggu, atau Libur Nasional.\n- Konfirmasi pembelian antara pukul 13.00-23.59 WIB: Membutuhkan waktu estimasi 2 hari kerja bursa, tidak termasuk hari Sabtu, Minggu, atau Libur Nasional.\n\nNasabah dapat menunggu terlebih dahulu dan melakukan pengecekan berkala sesuai estimasi waktu yang telah disampaikan. Untuk informasi lebih detail mengenai jam perdagangan pembelian Reksadana, nasabah dapat merujuk pada tautan berikut: [URL].",
+    "tags": [
+      "Reksadana",
+      "Pembelian",
+      "Estimasi",
+      "Waktu Proses",
+      "Tertunda",
+      "Transaksi",
+      "Bursa",
+      "Hari Kerja"
+    ],
+    "source_ticket_count": 3
+  },
+  {
+    "id": "kb_034",
+    "category": "Transaksi Gagal",
+    "title": "Panduan Penanganan Awal Kendala Transaksi Gagal",
+    "content": "Saat menerima laporan kendala transaksi gagal, ikuti langkah-langkah berikut:\n\n1.  **Sapaan dan Permohonan Maaf:** Sapa pelanggan dengan ramah dan sampaikan permohonan maaf atas ketidaknyamanan yang dialami terkait kendala transaksi gagal.\n    *Contoh: 'Hai Kak, selamat [Pagi/Siang/Sore/Malam]. Mohon maaf atas ketidaknyamanan yang Anda alami perihal kendala transaksi gagal.'*\n\n2.  **Informasi Pengecekan Awal:** Beritahukan bahwa pengecekan awal akan segera dilakukan.\n    *Contoh: 'Kami akan segera membantu pengecekan terkait kendala Anda. Mohon menunggu.'*\n\n3.  **Permintaan Informasi Tambahan (Jika Diperlukan):** Jika pengecekan awal membutuhkan data lebih lanjut, mintalah informasi yang relevan.\n    *Contoh A (Data Akun): 'Untuk membantu proses pengecekan lebih lanjut, mohon informasikan nomor handphone dan email terdaftar pada akun Pluang Anda.'*\n    *Contoh B (Bukti Visual): 'Agar kami dapat melakukan pengecekan lebih lanjut, mohon informasikan lampiran tangkapan layar (screenshot) detail kendala Anda.'*\n\n4.  **Penanganan Kendala Bersifat Massal (Jika Relevan):** Apabila kendala diketahui bersifat massal atau sedang dalam penanganan tim teknis, informasikan kepada pelanggan.\n    *Contoh: 'Kami telah menerima beberapa laporan serupa terkait kendala ini. Tim kami sedang berupaya menangani hal tersebut agar dapat segera kembali normal secepatnya. Keamanan dan kenyamanan pengguna adalah prioritas utama kami.'*\n    *Instruksikan pelanggan untuk menunggu dan memantau secara berkala melalui aplikasi Pluang.*",
+    "tags": [
+      "transaksi gagal",
+      "penarikan dana",
+      "penjualan emas",
+      "kripto futures",
+      "kendala transaksi",
+      "pengecekan",
+      "informasi tambahan",
+      "screenshot",
+      "masalah sistem",
+      "pluang"
+    ],
+    "source_ticket_count": 3
+  }
+]
